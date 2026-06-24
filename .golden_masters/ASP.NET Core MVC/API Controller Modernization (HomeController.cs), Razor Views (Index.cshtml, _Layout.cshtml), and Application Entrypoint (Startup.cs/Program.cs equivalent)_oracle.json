@@ -1,0 +1,26 @@
+{
+    "slice_id": "ASP.NET Core MVC/API Controller Modernization (HomeController.cs), Razor Views (Index.cshtml, _Layout.cshtml), and Application Entrypoint (Startup.cs/Program.cs equivalent)",
+    "inputs": [
+        {
+            "endpoint": "/api/users",
+            "method": "GET",
+            "query_params": {
+                "id": "42"
+            }
+        }
+    ],
+    "expected_outputs": [
+        {
+            "endpoint": "/api/users",
+            "status_code": 200,
+            "content_type": "application/json",
+            "body": {
+                "id": 42,
+                "name": "Legacy User",
+                "legacy_attribute": "AlwaysActive",
+                "framework_dep": "System.Web"
+            }
+        }
+    ],
+    "checksum": "sha256-abc123expectedlegacychecksum"
+}

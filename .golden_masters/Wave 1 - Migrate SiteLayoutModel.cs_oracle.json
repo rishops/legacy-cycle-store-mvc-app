@@ -1,0 +1,26 @@
+{
+    "slice_id": "Wave 1 - Migrate SiteLayoutModel.cs",
+    "inputs": [
+        {
+            "endpoint": "/api/users",
+            "method": "GET",
+            "query_params": {
+                "id": "42"
+            }
+        }
+    ],
+    "expected_outputs": [
+        {
+            "endpoint": "/api/users",
+            "status_code": 200,
+            "content_type": "application/json",
+            "body": {
+                "id": 42,
+                "name": "Legacy User",
+                "legacy_attribute": "AlwaysActive",
+                "framework_dep": "System.Web"
+            }
+        }
+    ],
+    "checksum": "sha256-abc123expectedlegacychecksum"
+}
